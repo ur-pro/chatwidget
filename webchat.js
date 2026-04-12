@@ -339,8 +339,9 @@
             background: linear-gradient(135deg, var(--chat-color-primary) 0%, var(--chat-color-secondary) 100%);
             color: white;
              border: none;
+             
             cursor: pointer;
-            box-shadow: var(--chat-shadow-md);
+             box-shadow: 0 0 0 2px #ffffff, 0 10px 15px rgba(30, 58, 138, 0.2);
             z-index: 999;
             transition: var(--chat-transition);
             display: flex;
