@@ -42,7 +42,7 @@
             background: var(--chat-color-surface);
             border-radius: var(--chat-radius-lg);
             box-shadow: var(--chat-shadow-lg);
-            border: 1px solid var(--chat-color-light);
+            border: 1px solid #ffffff;
             overflow: hidden;
             display: none;
             flex-direction: column;
