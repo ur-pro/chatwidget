@@ -42,7 +42,7 @@
             background: var(--chat-color-surface);
             border-radius: var(--chat-radius-lg);
             box-shadow: var(--chat-shadow-lg);
-            border: 1px solid #ffffff;
+            border: 1px solid --chat-color-light;
             overflow: hidden;
             display: none;
             flex-direction: column;
@@ -143,7 +143,8 @@
             padding: 14px 20px;
             background: linear-gradient(135deg, var(--chat-color-primary) 0%, var(--chat-color-secondary) 100%);
             color: white;
-            border: none;
+            border: 2px solid #ffffff;
+box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2), var(--chat-shadow-md);
             border-radius: var(--chat-radius-md);
             cursor: pointer;
             font-size: 15px;
