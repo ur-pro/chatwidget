@@ -338,10 +338,9 @@
             border-radius: var(--chat-radius-full);
             background: linear-gradient(135deg, var(--chat-color-primary) 0%, var(--chat-color-secondary) 100%);
             color: white;
-             border: 2px solid #ffffff !important;
-    box-sizing: border-box;
+             border: none;
             cursor: pointer;
-            
+            box-shadow: var(--chat-shadow-md);
             z-index: 999;
             transition: var(--chat-transition);
             display: flex;
