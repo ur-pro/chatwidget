@@ -333,17 +333,14 @@
 
         .chat-assist-widget .chat-launcher {
             position: fixed;
-            bottom: 20px;
+            bottom: 50px;
             height: 56px;
             border-radius: var(--chat-radius-full);
             background: linear-gradient(135deg, var(--chat-color-primary) 0%, var(--chat-color-secondary) 100%);
             color: white;
              border: 2px solid #ffffff !important;
             cursor: pointer;
-            
-            box-shadow: 
-        0 0 0 2px #ffffff, 
-        0 4px 6px rgba(30, 58, 138, 0.15);
+            box-shadow: var(--chat-shadow-md);
             z-index: 999;
             transition: var(--chat-transition);
             display: flex;
