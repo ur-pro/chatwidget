@@ -337,9 +337,8 @@
             height: 56px;
             border-radius: var(--chat-radius-full);
             background: linear-gradient(135deg, var(--chat-color-primary) 0%, var(--chat-color-secondary) 100%);
-            color: white;
-            border: 2px solid #ffffff;
-box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2), var(--chat-shadow-md);
+            
+            border: none;
             cursor: pointer;
             box-shadow: var(--chat-shadow-md);
             z-index: 999;
