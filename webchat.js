@@ -129,7 +129,7 @@
         .chat-assist-widget .chat-welcome-title {
             font-size: 22px;
             font-weight: 700;
-            color: var(--chat-color-text);
+             color: #000000 !important;
             margin-bottom: 24px;
             line-height: 1.3;
         }
