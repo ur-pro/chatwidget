@@ -545,8 +545,8 @@
             welcomeText: '',
             responseTimeText: '',
             poweredBy: {
-                text: 'XLNC Digital',
-                link: 'https://xlncdigital.com'
+                text: 'Divigi Digital Agency',
+                link: 'https://divigi.com'
             }
         },
         style: {
