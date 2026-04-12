@@ -341,7 +341,7 @@
              border: none;
              
             cursor: pointer;
-             box-shadow: 0 0 0 2px #ffffff, 0 10px 15px rgba(30, 58, 138, 0.2);
+             box-shadow: 0 0 0 2px #ffffff, var(--chat-shadow-md);
             z-index: 999;
             transition: var(--chat-transition);
             display: flex;
