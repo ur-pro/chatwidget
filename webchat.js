@@ -89,6 +89,9 @@
             font-weight: 600;
             color: white;
         }
+        .dark .chat-assist-widget .chat-welcome-title {
+		  color: #000000;
+	  }
 
         .chat-assist-widget .chat-close-btn {
             position: absolute;
