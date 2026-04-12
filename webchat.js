@@ -341,7 +341,7 @@
              border: 2px solid #ffffff !important;
     box-sizing: border-box;
             cursor: pointer;
-            box-shadow: var(--chat-shadow-md);
+            
             z-index: 999;
             transition: var(--chat-transition);
             display: flex;
